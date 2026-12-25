@@ -1,0 +1,108 @@
+{
+  "executed_at": "2026-12-25T10:03:36.565313+08:00",
+  "base_url": "http://127.0.0.1:8080",
+  "tests": [
+    {
+      "name": "student_registration",
+      "passed": true,
+      "detail": {
+        "status": 201
+      }
+    },
+    {
+      "name": "eight_same_key_requests",
+      "passed": true,
+      "detail": {
+        "statuses": [
+          201,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200
+        ],
+        "unique_review_ids": 1
+      }
+    },
+    {
+      "name": "pending_is_private",
+      "passed": true,
+      "detail": {
+        "review_id": 129
+      }
+    },
+    {
+      "name": "eight_distinct_keys_daily_limit",
+      "passed": true,
+      "detail": {
+        "statuses": [
+          400,
+          201,
+          400,
+          400,
+          400,
+          400,
+          400,
+          400
+        ]
+      }
+    },
+    {
+      "name": "admin_publish",
+      "passed": true,
+      "detail": {
+        "status": 200
+      }
+    },
+    {
+      "name": "merchant_reply",
+      "passed": true,
+      "detail": {
+        "status": 200
+      }
+    },
+    {
+      "name": "public_review_and_reply",
+      "passed": true,
+      "detail": {
+        "reply_count": 1,
+        "anonymous": true
+      }
+    },
+    {
+      "name": "student_admin_isolation",
+      "passed": true,
+      "detail": {
+        "status": 403
+      }
+    },
+    {
+      "name": "scoped_csv_export",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "other_stall_excluded": true
+      }
+    },
+    {
+      "name": "withdrawal_removes_public_review",
+      "passed": true,
+      "detail": {
+        "reviews_soft_withdrawn": 2
+      }
+    }
+  ],
+  "summary": {
+    "total": 10,
+    "passed": 10
+  },
+  "latency_observation": {
+    "scope": "30 serial loopback read requests, not a load test",
+    "samples": 30,
+    "p95_ms": 36.05,
+    "max_ms": 39.45
+  },
+  "cleanup": "Two test reviews soft-withdrawn; synthetic student and audit history retained."
+}

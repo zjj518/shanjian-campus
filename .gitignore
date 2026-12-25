@@ -1,0 +1,12 @@
+/target/
+/data/
+/uploads/
+/.m2/
+/.tools/
+/.env
+*.log
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db

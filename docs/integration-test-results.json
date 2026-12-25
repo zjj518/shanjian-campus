@@ -1,0 +1,160 @@
+{
+  "source": "Maven Surefire XML reports",
+  "suites": [
+    {
+      "suite": "cn.shanjian.CampusIntegrationTest",
+      "tests": 29,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 6.038,
+      "cases": [
+        {
+          "name": "registrationBoundaryAndDuplicate",
+          "seconds": 0.706,
+          "result": "passed"
+        },
+        {
+          "name": "acceptsMinimumAndMaximumThenWithdraws",
+          "seconds": 0.062,
+          "result": "passed"
+        },
+        {
+          "name": "searchAndFilter",
+          "seconds": 0.061,
+          "result": "passed"
+        },
+        {
+          "name": "merchantCanReplyOnlyOwnStallAndAtMostThreeTimes",
+          "seconds": 0.068,
+          "result": "passed"
+        },
+        {
+          "name": "managerCannotAuditOtherCanteen",
+          "seconds": 0.016,
+          "result": "passed"
+        },
+        {
+          "name": "differentKeySameDayBlocked",
+          "seconds": 0.022,
+          "result": "passed"
+        },
+        {
+          "name": "scoreAndTextBoundaries",
+          "seconds": 0.028,
+          "result": "passed"
+        },
+        {
+          "name": "publicMenuAndPrivacy",
+          "seconds": 0.036,
+          "result": "passed"
+        },
+        {
+          "name": "lowSampleDishShowsInsufficientAndNoRanking",
+          "seconds": 0.075,
+          "result": "passed"
+        },
+        {
+          "name": "anonymousCannotWrite",
+          "seconds": 0.006,
+          "result": "passed"
+        },
+        {
+          "name": "approvalPublishesAndSecondAuditConflicts",
+          "seconds": 0.019,
+          "result": "passed"
+        },
+        {
+          "name": "reportHideAndAppealRestoreFlow",
+          "seconds": 0.05,
+          "result": "passed"
+        },
+        {
+          "name": "realCsrfTokenLoginThenSubmit",
+          "seconds": 0.143,
+          "result": "passed"
+        },
+        {
+          "name": "wrongPasswordAndDisabledUserRejected",
+          "seconds": 0.144,
+          "result": "passed"
+        },
+        {
+          "name": "sameKeyReplaysBeforeDailyLimit",
+          "seconds": 0.02,
+          "result": "passed"
+        },
+        {
+          "name": "fractionalScoreAndMissingPeriodRejected",
+          "seconds": 0.015,
+          "result": "passed"
+        },
+        {
+          "name": "loginSessionAndLogout",
+          "seconds": 0.072,
+          "result": "passed"
+        },
+        {
+          "name": "privateImageOwnershipEnforced",
+          "seconds": 0.014,
+          "result": "passed"
+        },
+        {
+          "name": "statisticsAndCsvRespectScope",
+          "seconds": 0.02,
+          "result": "passed"
+        },
+        {
+          "name": "realImageUploadPublicationAndWithdrawalAccess",
+          "seconds": 0.106,
+          "result": "passed"
+        },
+        {
+          "name": "newDishVisibleWithoutReviewsAndCanBeUnlisted",
+          "seconds": 0.012,
+          "result": "passed"
+        },
+        {
+          "name": "fakeImageIsRejected",
+          "seconds": 0.009,
+          "result": "passed"
+        },
+        {
+          "name": "editingPublishedReviewReturnsToPending",
+          "seconds": 0.016,
+          "result": "passed"
+        },
+        {
+          "name": "roleIsolation",
+          "seconds": 0.006,
+          "result": "passed"
+        },
+        {
+          "name": "pendingDoesNotChangePublicScore",
+          "seconds": 0.012,
+          "result": "passed"
+        },
+        {
+          "name": "authorAndTimeWindowEnforced",
+          "seconds": 0.018,
+          "result": "passed"
+        },
+        {
+          "name": "feedbackDeduplicates",
+          "seconds": 0.012,
+          "result": "passed"
+        },
+        {
+          "name": "csrfIsRequired",
+          "seconds": 0.005,
+          "result": "passed"
+        },
+        {
+          "name": "registrationCannotChooseAdminRole",
+          "seconds": 0.064,
+          "result": "passed"
+        }
+      ]
+    }
+  ]
+}
